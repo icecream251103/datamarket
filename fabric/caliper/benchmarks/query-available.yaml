@@ -1,0 +1,25 @@
+test:
+  name: QueryDatasetsAvailable Throughput Test
+  description: Đo throughput CouchDB rich query — đọc danh sách dataset AVAILABLE
+  workers:
+    number: 5
+  rounds:
+    - label: query-5w-tps50
+      description: 5 workers, 500 evaluations, 50 TPS
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 50
+      workload:
+        module: workloads/query-available.js
+
+    - label: query-10w-tps100
+      description: 10 workers, 500 evaluations, 100 TPS
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      workload:
+        module: workloads/query-available.js

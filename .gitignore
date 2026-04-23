@@ -1,0 +1,42 @@
+# ============================================
+# PPP Financial Data Marketplace — .gitignore
+# ============================================
+
+# Node
+node_modules/
+.next/
+out/
+.env.local
+
+# Go
+vendor/
+*.exe
+*.test
+*.out
+
+# Docker / Fabric
+fabric/fabric-samples/
+*.tar.gz
+wallet/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Caliper reports
+fabric/caliper/reports/
+fabric/caliper/node_modules/
+
+# Off-chain data (sensitive — keep sample only)
+offchain-data/*.enc
+
+# Windows special device file
+nul
+week1.log

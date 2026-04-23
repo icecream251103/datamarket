@@ -1,0 +1,11 @@
+datasetID,customerID,creditScore,loanAmount,loanStatus,incomeRange,region
+FIN-C0001,anon_1af3,720,150000000,approved,15-20M,HN
+FIN-C0002,anon_2bc4,580,80000000,rejected,8-10M,HCM
+FIN-C0003,anon_3cd5,650,200000000,approved,20-25M,DN
+FIN-C0004,anon_4de6,490,50000000,rejected,5-8M,CT
+FIN-C0005,anon_5ef7,780,500000000,approved,50-70M,HN
+FIN-C0006,anon_6f08,610,120000000,approved,12-15M,HP
+FIN-C0007,anon_7a19,540,90000000,pending,9-12M,HCM
+FIN-C0008,anon_8b2a,700,300000000,approved,30-40M,HN
+FIN-C0009,anon_9c3b,460,40000000,rejected,4-6M,BD
+FIN-C0010,anon_0d4c,750,250000000,approved,25-30M,DN

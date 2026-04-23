@@ -1,0 +1,46 @@
+test:
+  name: BuyDataset Stress Test
+  description: >
+    Đo TPS và latency khi N buyers gọi BuyDataset đồng thời.
+    Assumption: Dataset FIN001 đã ở trạng thái AVAILABLE trước khi chạy.
+  workers:
+    number: 5
+  rounds:
+    - label: buy-5w-tps20
+      description: 5 workers, 200 tx, rate 20 TPS
+      txNumber: 200
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 20
+      workload:
+        module: workloads/buy-dataset.js
+        arguments:
+          datasetID: FIN001
+          buyerPrefix: Stress5
+
+    - label: buy-10w-tps40
+      description: 10 workers, 200 tx, rate 40 TPS
+      txNumber: 200
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 40
+      workload:
+        module: workloads/buy-dataset.js
+        arguments:
+          datasetID: FIN001
+          buyerPrefix: Stress10
+
+    - label: buy-20w-tps80
+      description: 20 workers, 200 tx, rate 80 TPS
+      txNumber: 200
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 80
+      workload:
+        module: workloads/buy-dataset.js
+        arguments:
+          datasetID: FIN001
+          buyerPrefix: Stress20
